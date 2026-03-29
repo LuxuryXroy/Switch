@@ -11,8 +11,8 @@ local config = getgenv().SwitchHub_Config
 local settings = config and config["Settings"] or {}
 local hopDelay = tonumber(settings["HopServer"]) or 1
 
--- Giới hạn từ 1 đến 20 giây
-hopDelay = math.clamp(hopDelay, 1, 20)
+-- Giới hạn từ 1 đến 120 giây
+hopDelay = math.clamp(hopDelay, 1, 120)
 
 print("[HopServer] ✅ Config đã tải | Hop sau: " .. hopDelay .. " giây")
 
